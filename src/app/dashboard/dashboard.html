@@ -1,0 +1,7 @@
+<h2>Top Heroes</h2>
+
+<div class="heroes-menu">
+  @for (hero of fivHero; track hero.id) {
+    <a routerLink="/detail/{{ hero.id }}">{{ hero.name }}</a>
+  }
+</div>
